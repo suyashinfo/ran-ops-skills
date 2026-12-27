@@ -1,0 +1,17 @@
+# RAN Operations Project
+
+## Context
+- RAT / vendor / release: <fill in>
+- OSS/NMS sources: <PM, FM, CM, inventory, ticketing>
+- Systems of record: <name them; this tool feeds them, it does not replace them>
+
+## Rules
+- Read-only against live network systems unless a human approves that exact action, scope and window.
+- No secrets, subscriber data or customer-identifying data in code, logs or commits.
+- Evidence over inference: label findings Observed / Calculated / Inferred / Unknown.
+- Every change needs a MOP, pre/post checks and rollback (see config-change-safety skill).
+- Verify on a phone viewport and test every export before calling a tool done.
+
+## Skills in this project
+ran-kpi-analysis, ran-alarm-correlation, cm-dump-audit, neighbour-rf-audit,
+config-change-safety, noc-rca, oss-api-integration, siteops-workflow
